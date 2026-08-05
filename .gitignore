@@ -1,0 +1,18 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+
+# QA screenshots
+qa/
+
+# local overrides
+*.local
+
+# python
+__pycache__/
+*.py[cod]
+
+# os
+.DS_Store
