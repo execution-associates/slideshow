@@ -10,7 +10,7 @@ set -euo pipefail
 PORT="${1:-5173}"
 PROJ="$(cd "$(dirname "$0")/.." && pwd)"
 OUTDIR="$PROJ/qa"
-SESSION="slide-deck-qa"
+SESSION="slideshow-qa"
 N=$(grep -c "id:" "$PROJ/src/slides.ts")
 
 mkdir -p "$OUTDIR"

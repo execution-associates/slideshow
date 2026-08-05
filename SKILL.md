@@ -1,5 +1,5 @@
 ---
-name: slide-deck
+name: slideshow
 description: >
   Build a presentable, animated slide deck as a React web app (Vite + React +
   TypeScript + Framer Motion) from source material — an outline, an infographic,
@@ -8,9 +8,11 @@ description: >
   per slide with the Codex CLI, or QA a deck slide-by-slide with agent-browser.
   Covers authoring + local QA only — NOT hosting or deployment (deploy however
   you normally would). Ships a ready-to-copy template under ./template.
+  Formerly named slide-deck — trigger on "slide-deck" or "slide deck" requests
+  just the same.
 ---
 
-# Slide Deck — animated React presentations
+# Slideshow — animated React slide decks
 
 Turn source material into a full-screen-presentable slide deck: one full-bleed
 cinematic background image per slide, bold typographic overlays, and slick
@@ -152,7 +154,7 @@ body → footnote) and the background does a slow Ken-Burns zoom. All of this is
 - **Confirm which dev server you're screenshotting.** Always check
   `location.host` — a bumped Vite port (5173→5174) means you can QA a different
   project's app and chase phantom bugs.
-- **Use a task-specific agent-browser session** (`--session slide-deck-qa`) and
+- **Use a task-specific agent-browser session** (`--session slideshow-qa`) and
   close it when done, so you don't collide with other browser sessions.
 - **Keep copy short.** The layouts are tuned for headlines and phrases; long
   paragraphs overflow the 16:9 stage. Cut, don't shrink.

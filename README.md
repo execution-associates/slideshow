@@ -1,10 +1,10 @@
-# slide-deck
+# slideshow
 
 An agent skill that turns source material into animated, presentable React slide decks.
 
 ## What this is
 
-`slide-deck` is an [Agent Skill](https://docs.claude.com/en/docs/claude-code/skills) for Claude Code. It's two things:
+`slideshow` (formerly `slide-deck`) is an [Agent Skill](https://docs.claude.com/en/docs/claude-code/skills) for Claude Code. It's two things:
 
 - **[`SKILL.md`](SKILL.md)** — the instructions the agent follows to go from an outline, infographic, document, or pile of rough notes to a finished deck.
 - **[`template/`](template)** — a complete, ready-to-copy Vite + React + TypeScript + Framer Motion scaffold that the agent copies into a new project and fills in.
@@ -16,13 +16,13 @@ The decks it produces are dark and editorial: one full-bleed cinematic backgroun
 Clone it into your personal skills directory:
 
 ```bash
-git clone https://github.com/Orange-County-AI/slide-deck ~/.claude/skills/slide-deck
+git clone https://github.com/Orange-County-AI/slideshow ~/.claude/skills/slideshow
 ```
 
 Or into a single project, so the whole team gets it:
 
 ```bash
-git clone https://github.com/Orange-County-AI/slide-deck .claude/skills/slide-deck
+git clone https://github.com/Orange-County-AI/slideshow .claude/skills/slideshow
 ```
 
 Then just ask Claude Code to make you a deck.
