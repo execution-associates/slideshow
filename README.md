@@ -16,13 +16,13 @@ The decks it produces are dark and editorial: one full-bleed cinematic backgroun
 Clone it into your personal skills directory:
 
 ```bash
-git clone https://github.com/Orange-County-AI/slideshow ~/.claude/skills/slideshow
+git clone https://github.com/execution-associates/slideshow ~/.claude/skills/slideshow
 ```
 
 Or into a single project, so the whole team gets it:
 
 ```bash
-git clone https://github.com/Orange-County-AI/slideshow .claude/skills/slideshow
+git clone https://github.com/execution-associates/slideshow .claude/skills/slideshow
 ```
 
 Then just ask Claude Code to make you a deck.
